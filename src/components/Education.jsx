@@ -4,7 +4,7 @@ import { educationList } from '../data/content';
 
 export default function Education() {
   return (
-    <section id="educacion" className="py-20 bg-zinc-100 dark:bg-zinc-900 scroll-mt-16">
+    <section id="educacion" className="py-20 bg-zinc-100/70 dark:bg-zinc-900/70 backdrop-blur-md scroll-mt-16">
       <div className="max-w-5xl mx-auto px-4">
         <div className="flex items-center gap-3 mb-8">
           <div className="p-3 rounded-xl bg-red-100 dark:bg-red-950">

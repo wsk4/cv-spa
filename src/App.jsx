@@ -10,7 +10,8 @@ import Contact from './components/Contact';
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-stone-50 dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100 transition-colors">
+    <div className="min-h-screen text-zinc-900 dark:text-zinc-100 transition-colors">
+      <div className="galaxy-bg" aria-hidden="true"></div>
       <Navbar />
       <main>
         <Hero />
