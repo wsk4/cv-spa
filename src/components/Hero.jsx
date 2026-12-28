@@ -67,10 +67,13 @@ export default function Hero() {
 
           <div className="md:col-span-5 flex justify-center print:hidden">
             <div className="relative w-64 h-64 sm:w-80 sm:h-80 rounded-3xl overflow-hidden shadow-2xl border-4 border-red-500/20 bg-gradient-to-br from-red-600 to-rose-900 flex items-center justify-center group">
-              <div className="absolute inset-0 bg-black/10 backdrop-blur-[2px]"></div>
-              <span className="relative text-7xl sm:text-8xl font-black text-white tracking-widest drop-shadow-md">
-                WSK
-              </span>
+              <img
+                src={personalInfo.avatar}
+                alt={personalInfo.name}
+                width="320"
+                height="320"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
             </div>
           </div>
         </div>

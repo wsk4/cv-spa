@@ -22,9 +22,15 @@ export default function About() {
             <p>{t.aboutP3}</p>
           </div>
           <div className="flex items-center justify-center print:hidden">
-            <div className="w-64 h-64 rounded-full bg-gradient-to-br from-red-500 to-red-700 flex items-center justify-center shadow-2xl">
-              <span className="text-6xl font-black text-white" aria-hidden="true">MG</span>
-              <span className="sr-only">{personalInfo.name}</span>
+            <div className="w-64 h-64 rounded-full overflow-hidden bg-gradient-to-br from-red-500 to-red-700 flex items-center justify-center shadow-2xl border-4 border-red-500/20">
+              <img
+                src={personalInfo.avatar}
+                alt={personalInfo.name}
+                width="256"
+                height="256"
+                loading="lazy"
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
         </div>

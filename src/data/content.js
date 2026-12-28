@@ -11,6 +11,7 @@ export const personalInfo = {
     en: "Passionate about frontend and backend web development, building modern, scalable applications with excellent user experience. Active student at Duoc UC with solid skills in JavaScript, TypeScript, React, Next.js and databases."
   },
   github: "https://github.com/wsk4",
+  avatar: "https://avatars.githubusercontent.com/u/173819587?v=4&s=640",
   email: "maa.gonzalezva@gmail.com",
   location: { es: "Chile", en: "Chile" }
 };
