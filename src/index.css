@@ -111,14 +111,20 @@
     color: #b91c1c !important;
   }
   main > section {
-    padding-top: 10pt !important;
-    padding-bottom: 10pt !important;
+    padding-top: 8pt !important;
+    padding-bottom: 6pt !important;
     break-inside: avoid;
     page-break-inside: avoid;
   }
   main h2 {
-    font-size: 16pt !important;
-    margin-bottom: 8pt !important;
+    font-size: 15pt !important;
+    margin-bottom: 6pt !important;
+  }
+  footer {
+    padding-top: 6pt !important;
+    padding-bottom: 2pt !important;
+    font-size: 9pt !important;
+    break-inside: avoid;
   }
   a {
     text-decoration: none;
