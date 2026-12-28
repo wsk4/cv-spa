@@ -7,13 +7,16 @@ import Experience from './components/Experience';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Contact from './components/Contact';
+import { useLang } from './context/LangContext';
 
 export default function App() {
+  const { t } = useLang();
   return (
     <div className="min-h-screen text-zinc-900 dark:text-zinc-100 transition-colors">
       <div className="galaxy-bg" aria-hidden="true"></div>
+      <a href="#contenido" className="skip-link">{t.skipLink}</a>
       <Navbar />
-      <main>
+      <main id="contenido">
         <Hero />
         <About />
         <Education />
@@ -23,7 +26,7 @@ export default function App() {
         <Contact />
       </main>
       <footer className="py-8 border-t border-zinc-200 dark:border-zinc-800 text-center text-sm text-zinc-500 dark:text-zinc-400">
-        <p>© {new Date().getFullYear()} Matías González (wsk4). Estudiante de Ingeniería en Informática en Duoc UC.</p>
+        <p>{t.footer(new Date().getFullYear())}</p>
       </footer>
     </div>
   );

@@ -45,3 +45,86 @@
 .dark .galaxy-bg::after {
   background: rgba(9, 9, 11, 0.5);
 }
+
+/* Accesibilidad: enlace de salto y foco visible */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: #dc2626;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 0 0 0.5rem 0;
+  font-weight: 600;
+}
+.skip-link:focus {
+  left: 0;
+}
+:focus-visible {
+  outline: 2px solid #dc2626;
+  outline-offset: 2px;
+}
+
+/* Respeto por usuarios con preferencia de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Impresión: CV limpio de 1-2 páginas (Ctrl+P / Descargar CV) */
+@media print {
+  .galaxy-bg,
+  header,
+  .skip-link {
+    display: none !important;
+  }
+  html,
+  body {
+    background: #fff !important;
+    color: #111 !important;
+    font-size: 11pt;
+  }
+  main > section {
+    background: #fff !important;
+    backdrop-filter: none !important;
+    padding-top: 10pt !important;
+    padding-bottom: 10pt !important;
+    border-color: #e5e5e5 !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  main h2 {
+    font-size: 16pt !important;
+    margin-bottom: 8pt !important;
+  }
+  main strong {
+    color: #b91c1c !important;
+  }
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  a {
+    color: inherit !important;
+    text-decoration: none;
+  }
+  #contacto a::after {
+    content: " (" attr(href) ")";
+    font-size: 8.5pt;
+    color: #555;
+    word-break: break-all;
+  }
+  footer::after {
+    content: " · https://wsk4.github.io/cv-spa/";
+    color: #555;
+  }
+}
