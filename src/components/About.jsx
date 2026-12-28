@@ -21,7 +21,7 @@ export default function About() {
             <p>{t.aboutP2}</p>
             <p>{t.aboutP3}</p>
           </div>
-          <div className="flex items-center justify-center">
+          <div className="flex items-center justify-center print:hidden">
             <div className="w-64 h-64 rounded-full bg-gradient-to-br from-red-500 to-red-700 flex items-center justify-center shadow-2xl">
               <span className="text-6xl font-black text-white" aria-hidden="true">MG</span>
               <span className="sr-only">{personalInfo.name}</span>

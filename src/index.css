@@ -90,15 +90,29 @@
   html,
   body {
     background: #fff !important;
-    color: #111 !important;
     font-size: 11pt;
   }
-  main > section {
-    background: #fff !important;
+  /* Fuerza apariencia de papel aunque el sitio esté en modo oscuro */
+  *,
+  *::before,
+  *::after {
+    background: transparent !important;
+    color: #111 !important;
+    border-color: #d4d4d4 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
     backdrop-filter: none !important;
+  }
+  main h1,
+  main h2,
+  main strong,
+  main [class*="rounded-full"],
+  main [class*="bg-red"] {
+    color: #b91c1c !important;
+  }
+  main > section {
     padding-top: 10pt !important;
     padding-bottom: 10pt !important;
-    border-color: #e5e5e5 !important;
     break-inside: avoid;
     page-break-inside: avoid;
   }
@@ -106,15 +120,7 @@
     font-size: 16pt !important;
     margin-bottom: 8pt !important;
   }
-  main strong {
-    color: #b91c1c !important;
-  }
-  * {
-    box-shadow: none !important;
-    text-shadow: none !important;
-  }
   a {
-    color: inherit !important;
     text-decoration: none;
   }
   #contacto a::after {
