@@ -6,7 +6,7 @@ export default function About() {
   const { t } = useLang();
 
   return (
-    <section id="sobre-mi" className="py-20 border-t border-zinc-200 dark:border-zinc-800 scroll-mt-16 bg-white/40 dark:bg-zinc-900/40 backdrop-blur-sm">
+    <section id="sobre-mi" className="py-20 border-t border-zinc-200 dark:border-zinc-800 scroll-mt-16 backdrop-blur-sm">
       <div className="max-w-5xl mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-bold text-zinc-900 dark:text-white mb-8">{t.aboutTitle}</h2>
         <div className="grid md:grid-cols-2 gap-8">

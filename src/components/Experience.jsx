@@ -7,7 +7,7 @@ export default function Experience() {
   const { tx, t } = useLang();
 
   return (
-    <section id="experiencia" className="py-20 scroll-mt-16 bg-white/40 dark:bg-zinc-900/40 backdrop-blur-sm">
+    <section id="experiencia" className="py-20 scroll-mt-16 backdrop-blur-sm">
       <div className="max-w-5xl mx-auto px-4">
         <div className="flex items-center gap-3 mb-8">
           <div className="p-3 rounded-xl bg-red-100 dark:bg-red-950">
