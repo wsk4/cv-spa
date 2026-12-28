@@ -12,7 +12,7 @@ export default function Skills() {
           </div>
           <h2 className="text-3xl md:text-4xl font-bold text-zinc-900 dark:text-white">Habilidades Técnicas</h2>
         </div>
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {skillsList.map((group, idx) => (
             <div key={idx} className="bg-white dark:bg-zinc-950 p-6 rounded-xl border border-zinc-200 dark:border-zinc-800">
               <h3 className="text-xl font-semibold text-red-600 dark:text-red-400 mb-4">{group.category}</h3>

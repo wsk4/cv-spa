@@ -38,15 +38,16 @@ export const experienceList = [
 
 export const skillsList = [
   { category: "Frontend", items: ["React", "Next.js", "TypeScript", "JavaScript (ES6+)", "Tailwind CSS", "HTML5 / CSS3", "Material UI"] },
-  { category: "Backend & Base de Datos", items: ["Node.js", "Express", "Prisma ORM", "PostgreSQL", "Bases de Datos Relacionales"] },
-  { category: "Herramientas & IA", items: ["Git & GitHub", "Vite", "Docker", "Gemini API", "Postman", "VS Code"] }
+  { category: "Backend & Base de Datos", items: ["Node.js", "Express", "Prisma ORM", "PostgreSQL", "Kafka", "RabbitMQ"] },
+  { category: "DevOps & Herramientas", items: ["Git & GitHub", "CI/CD con GitHub Actions", "Docker", "Vite", "Gemini API", "Postman"] },
+  { category: "Lenguajes", items: ["TypeScript", "JavaScript", "Python", "Java", "Kotlin", "SQL", "Shell"] }
 ];
 
 export const projectsList = [
   {
     title: "Vidal Store",
-    description: "Plataforma E-commerce completa con catálogo de productos, carrito de compras, gestión de órdenes y pasarela simulada.",
-    tags: ["React", "Tailwind CSS", "JavaScript", "Vite"],
+    description: "Plataforma E-commerce en microservicios con catálogo de productos, carrito de compras, gestión de órdenes, pasarela simulada y comunicación entre servicios mediante Kafka y RabbitMQ.",
+    tags: ["React", "TypeScript", "Kafka", "RabbitMQ", "Docker"],
     github: "https://github.com/wsk4/vidalstore",
     demo: "https://wsk4.github.io/vidalstore/"
   },
